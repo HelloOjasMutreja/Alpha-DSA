@@ -1,4 +1,4 @@
-# Day 04:  Bit mask + mod check (Nov 05)
+# Day 05:  Bit mask + mod check (Nov 05)
 
 | # | Problem | Role | Approach | Time | Space | Edge case I missed |
 |---|---------|------|----------|------|-------|--------------------|
