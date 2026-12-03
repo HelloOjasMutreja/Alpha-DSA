@@ -1,13 +1,9 @@
 
 def isPowerOfFour(n):
 
-    while n % 4 == 0 and n > 0:
-        if n == 4:
-            return True
-        else:
-            n //= 4
-
-    return n == 1
+    if n & (n-1) == 0 and (n & 0b1010101010101010101010101010101) != 0 and n > 0:
+        return True
+    else: return False
 
 
 test = {1: True, 2: False, 3: False, 4: True, 5: False, 6: False, 8: False, 12: False, 16: True, 64: True, 1073741824: True, 0: False, -4: False}
