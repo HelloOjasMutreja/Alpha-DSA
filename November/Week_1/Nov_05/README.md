@@ -1,0 +1,5 @@
+# Day 04:  Bit mask + mod check (Nov 05)
+
+| # | Problem | Role | Approach | Time | Space | Edge case I missed |
+|---|---------|------|----------|------|-------|--------------------|
+| 1 | [Power of Four](power_of_four.py) | Primary | Reject n <= 0. Then keep dividing n by 4 while it divides evenly, and a power of four ends at exactly 1, so the answer is n == 1. I also wrote it recursively (same idea on n // 4, with base cases for 1 and “not divisible by 4”) and with the largest-power trick: 4^15 = 1073741824 is the biggest power of four in 32-bit range | Loop: O(log n) Recursion: O(log n) Largest Power: O(1) | Loop: O(1) Recursion: O(log n) Largest Power: O(1) | put the loop’s real one here, which was putting the n == 1 check inside a loop that stops at 1, so every power of four returned False. Also say that the first version of the max trick used a float loop that never ended. |
